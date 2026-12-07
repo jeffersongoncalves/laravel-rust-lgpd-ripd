@@ -2,6 +2,10 @@
 
 # Laravel Rust LGPD RIPD
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-ripd?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-ripd/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-ripd/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-ripd/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-lgpd-ripd?style=flat-square)](LICENSE.md)
+
 LGPD data protection impact assessments (Relatório de Impacto à Proteção de Dados, art. 38) for [Laravel for Rust](https://laravel.com/rust): describe a processing activity's necessity, score its risks (likelihood x impact, 1 to 3, with LINDDUN threats) before and after the measures, record the DPO opinion, approve it and review it periodically. `candidates()` lists the processing activities of [laravel-rust-lgpd-records](https://github.com/jeffersongoncalves/laravel-rust-lgpd-records) that the ANPD is likely to ask one for: sensitive data (art. 38) or legitimate interest (art. 10, § 3).
 
 Rust port of [jeffersongoncalves/laravel-lgpd-ripd](https://github.com/jeffersongoncalves/laravel-lgpd-ripd).
