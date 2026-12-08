@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-lgpd-ripd"
+name = "jeffersongoncalves-laravel-rust-lgpd-ripd"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -8,10 +8,13 @@ license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-lgpd-ripd"
 keywords = ["laravel", "lgpd", "ripd", "dpia", "privacy"]
 
+[lib]
+name = "laravel_rust_lgpd_ripd"
+
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
-laravel-rust-lgpd = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-lgpd" }
-laravel-rust-lgpd-records = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-lgpd-records" }
+jeffersongoncalves-laravel-rust-lgpd = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-lgpd" }
+jeffersongoncalves-laravel-rust-lgpd-records = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-lgpd-records" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
