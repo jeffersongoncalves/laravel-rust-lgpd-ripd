@@ -10,8 +10,8 @@ keywords = ["laravel", "lgpd", "ripd", "dpia", "privacy"]
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
-laravel-rust-lgpd = { git = "https://github.com/jeffersongoncalves/laravel-rust-lgpd" }
-laravel-rust-lgpd-records = { git = "https://github.com/jeffersongoncalves/laravel-rust-lgpd-records" }
+laravel-rust-lgpd = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-lgpd" }
+laravel-rust-lgpd-records = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-lgpd-records" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 

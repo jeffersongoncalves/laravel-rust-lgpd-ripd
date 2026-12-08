@@ -18,9 +18,9 @@ Rust port of [jeffersongoncalves/laravel-lgpd-ripd](https://github.com/jefferson
 
 ```toml
 [dependencies]
-laravel-rust-lgpd = { git = "https://github.com/jeffersongoncalves/laravel-rust-lgpd" }
-laravel-rust-lgpd-records = { git = "https://github.com/jeffersongoncalves/laravel-rust-lgpd-records" }
-laravel-rust-lgpd-ripd = { git = "https://github.com/jeffersongoncalves/laravel-rust-lgpd-ripd" }
+laravel-rust-lgpd = "0.1"
+laravel-rust-lgpd-records = "0.1"
+laravel-rust-lgpd-ripd = "0.1"
 ```
 
 ```rust
