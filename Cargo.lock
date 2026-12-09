@@ -1434,6 +1434,51 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 
 [[package]]
+name = "jeffersongoncalves-laravel-rust-lgpd"
+version = "0.1.0"
+source = "git+https://github.com/jeffersongoncalves/laravel-rust-lgpd#ec99dafbd8ef632a713c1c7472dbb2a1e06402a8"
+dependencies = [
+ "jeffersongoncalves-laravel-rust-privacy",
+ "laravel-rust",
+]
+
+[[package]]
+name = "jeffersongoncalves-laravel-rust-lgpd-records"
+version = "0.1.0"
+source = "git+https://github.com/jeffersongoncalves/laravel-rust-lgpd-records#365525967ec64e80c20b08c0ddb4219c9188f690"
+dependencies = [
+ "jeffersongoncalves-laravel-rust-lgpd",
+ "laravel-rust",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "jeffersongoncalves-laravel-rust-lgpd-ripd"
+version = "0.1.0"
+dependencies = [
+ "jeffersongoncalves-laravel-rust-lgpd",
+ "jeffersongoncalves-laravel-rust-lgpd-records",
+ "laravel-rust",
+ "serde",
+ "serde_json",
+ "tokio",
+]
+
+[[package]]
+name = "jeffersongoncalves-laravel-rust-privacy"
+version = "0.2.0"
+source = "git+https://github.com/jeffersongoncalves/laravel-rust-privacy#517d40068ea6e6d68c8809429f3c93069c432b3c"
+dependencies = [
+ "hex",
+ "hmac",
+ "laravel-rust",
+ "serde",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
 name = "jiff"
 version = "0.2.46"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1952,38 +1997,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "laravel-rust-lgpd"
-version = "0.1.0"
-source = "git+https://github.com/jeffersongoncalves/laravel-rust-lgpd#b8f9297e29702fd541d1b353c61024689bea7d06"
-dependencies = [
- "laravel-rust",
- "laravel-rust-privacy",
-]
-
-[[package]]
-name = "laravel-rust-lgpd-records"
-version = "0.1.0"
-source = "git+https://github.com/jeffersongoncalves/laravel-rust-lgpd-records#cfac43f1e7d58cac2c473ee525400fee15251112"
-dependencies = [
- "laravel-rust",
- "laravel-rust-lgpd",
- "serde",
- "serde_json",
-]
-
-[[package]]
-name = "laravel-rust-lgpd-ripd"
-version = "0.1.0"
-dependencies = [
- "laravel-rust",
- "laravel-rust-lgpd",
- "laravel-rust-lgpd-records",
- "serde",
- "serde_json",
- "tokio",
-]
-
-[[package]]
 name = "laravel-rust-macro-support"
 version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2045,19 +2058,6 @@ dependencies = [
  "tokio",
  "tracing",
  "url",
-]
-
-[[package]]
-name = "laravel-rust-privacy"
-version = "0.2.0"
-source = "git+https://github.com/jeffersongoncalves/laravel-rust-privacy#2234e08e519a4bd9921cf5f4cf6442313e958027"
-dependencies = [
- "hex",
- "hmac",
- "laravel-rust",
- "serde",
- "serde_json",
- "sha2",
 ]
 
 [[package]]
