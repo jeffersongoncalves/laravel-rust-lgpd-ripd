@@ -1436,7 +1436,7 @@ checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 [[package]]
 name = "jeffersongoncalves-laravel-rust-lgpd"
 version = "0.1.0"
-source = "git+https://github.com/jeffersongoncalves/laravel-rust-lgpd#ec99dafbd8ef632a713c1c7472dbb2a1e06402a8"
+source = "git+https://github.com/jeffersongoncalves/laravel-rust-lgpd#cb254ad8173e2f9154567cf10306e0f3e7fbf0ee"
 dependencies = [
  "jeffersongoncalves-laravel-rust-privacy",
  "laravel-rust",
@@ -1445,7 +1445,7 @@ dependencies = [
 [[package]]
 name = "jeffersongoncalves-laravel-rust-lgpd-records"
 version = "0.1.0"
-source = "git+https://github.com/jeffersongoncalves/laravel-rust-lgpd-records#365525967ec64e80c20b08c0ddb4219c9188f690"
+source = "git+https://github.com/jeffersongoncalves/laravel-rust-lgpd-records#2b6141a7a5831819d6cbd3343ce456f980d57346"
 dependencies = [
  "jeffersongoncalves-laravel-rust-lgpd",
  "laravel-rust",
@@ -1468,7 +1468,7 @@ dependencies = [
 [[package]]
 name = "jeffersongoncalves-laravel-rust-privacy"
 version = "0.2.0"
-source = "git+https://github.com/jeffersongoncalves/laravel-rust-privacy#517d40068ea6e6d68c8809429f3c93069c432b3c"
+source = "git+https://github.com/jeffersongoncalves/laravel-rust-privacy#d1567ac02b3e30831c60794f45d9b7c764e25131"
 dependencies = [
  "hex",
  "hmac",
@@ -2982,9 +2982,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.156"
+version = "1.0.157"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5ff6772e1658675ee7446b4443a9723add91340a1081c4e31432767c910f7cc3"
+checksum = "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
 dependencies = [
  "foldhash",
  "indexmap",
